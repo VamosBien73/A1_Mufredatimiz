@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A1 Seviye İspanyolca İçerik Rehberi | VaBien Akademi</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Nunito:wght@400;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Nunito',sans-serif;background:#0c0d1f;color:#ddd;line-height:1.7}
+.top-bar{background:linear-gradient(135deg,#0d1b3e,#1a0a2e,#2d0a1e);padding:30px 20px;text-align:center;border-bottom:3px solid rgba(255,193,7,0.4)}
+.top-bar h1{font-family:'Poppins',sans-serif;font-size:28px;font-weight:900;background:linear-gradient(135deg,#fff,#ffc107,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.top-bar .sub{font-size:12px;color:rgba(255,255,255,0.45);letter-spacing:3px;margin-top:6px;text-transform:uppercase}
+.top-bar .brand{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;color:#ffc107;letter-spacing:4px;margin-bottom:10px}
+/* TOC */
+.toc{max-width:800px;margin:30px auto;padding:0 20px}
+.toc h2{font-family:'Poppins',sans-serif;font-size:20px;color:#ffc107;margin-bottom:16px;text-align:center}
+.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.toc-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:14px 16px;cursor:pointer;transition:all .2s;text-decoration:none;color:#ccc}
+.toc-item:hover{background:rgba(255,193,7,0.08);border-color:rgba(255,193,7,0.3)}
+.toc-num{font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;color:#ffc107;letter-spacing:1px}
+.toc-name{font-size:14px;font-weight:700;margin-top:2px}
+/* Sections */
+.container{max-width:800px;margin:0 auto;padding:20px}
+.unit{margin-bottom:40px}
+.unit-header{background:linear-gradient(135deg,#1a1c35,#222450);border:1px solid rgba(255,193,7,0.15);border-radius:16px;padding:20px;margin-bottom:20px;position:relative;overflow:hidden}
+.unit-header::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#ffc107,#ff6b35)}
+.unit-header .num{font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;color:#ffc107;letter-spacing:3px;text-transform:uppercase}
+.unit-header h2{font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;margin-top:4px}
+.unit-header .topics{font-size:12px;color:rgba(255,255,255,0.45);margin-top:6px}
+.card{background:linear-gradient(145deg,#141628,#1a1c35);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:14px}
+.card h3{font-family:'Poppins',sans-serif;font-size:16px;font-weight:700;color:#ffc107;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,193,7,0.15)}
+.card h4{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;color:#ff9800;margin:14px 0 8px;letter-spacing:1px;text-transform:uppercase}
+.card p{font-size:14px;margin-bottom:8px;color:#bbb}
+.card .highlight{color:#69f0ae;font-weight:700}
+.card .warn{color:#ff9800;font-weight:700}
+.card .key{color:#4fc3f7;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+th{background:rgba(255,193,7,0.12);color:#ffc107;font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;padding:10px 12px;text-align:left;letter-spacing:1px;border:1px solid rgba(255,255,255,0.08)}
+td{padding:8px 12px;border:1px solid rgba(255,255,255,0.06);color:#ccc;vertical-align:top}
+td:first-child{font-weight:600;color:#e0e0e0}
+tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+.example{background:rgba(255,255,255,0.03);border-left:3px solid #4fc3f7;padding:10px 14px;border-radius:0 8px 8px 0;margin:8px 0;font-size:13px}
+.example .es{color:#69f0ae;font-weight:700;font-style:italic}
+.example .tr{color:rgba(255,255,255,0.5);font-size:12px}
+.rule{background:rgba(244,67,54,0.08);border-left:3px solid #f44336;padding:10px 14px;border-radius:0 8px 8px 0;margin:8px 0;font-size:13px;color:#ef9a9a}
+.tip{background:rgba(0,200,83,0.06);border-left:3px solid #00c853;padding:10px 14px;border-radius:0 8px 8px 0;margin:8px 0;font-size:13px;color:#a5d6a7}
+.vocab-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.vocab-item{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:6px;font-size:13px;display:flex;justify-content:space-between}
+.vocab-item .es{color:#69f0ae;font-weight:600}
+.vocab-item .tr{color:rgba(255,255,255,0.5)}
+.conjugation{font-family:'Fira Code',monospace;font-size:13px}
+.conjugation .stem{color:#ccc}
+.conjugation .ending{color:#ffc107;font-weight:700}
+.footer{text-align:center;padding:30px;font-size:12px;color:rgba(255,255,255,0.3);border-top:1px solid rgba(255,255,255,0.05);margin-top:40px}
+@media(max-width:500px){.toc-grid{grid-template-columns:1fr}.vocab-grid{grid-template-columns:1fr}.top-bar h1{font-size:22px}}
+</style>
+</head>
+<body>
+<body> <center>
+    <img src="logo/VaBien_Akademi_logo_yatay.png" alt=""
+    width="350" height="300">
+</body>
+<div class="top-bar">
+<div class="brand">VaBien Akademi</div>
+<h1>A1 Seviye İspanyolca İçerik Rehberi</h1>
+<div class="sub">Nivel A1 · Guía Completa de Contenidos</div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc"><h2>📚 İçindekiler</h2>
+<div class="toc-grid">
+<a class="toc-item" href="#u1"><div class="toc-num">Ünite 1</div><div class="toc-name">Niyetler, Fiiller ve Zamirler</div></a>
+<a class="toc-item" href="#u2"><div class="toc-num">Ünite 2</div><div class="toc-name">Yerler, İklim ve Varlık</div></a>
+<a class="toc-item" href="#u3"><div class="toc-num">Ünite 3</div><div class="toc-name">Sayılar, Renkler ve İşaret Sıfatları</div></a>
+<a class="toc-item" href="#u4"><div class="toc-num">Ünite 4</div><div class="toc-name">Görünüm, Karakter ve Beğeniler</div></a>
+<a class="toc-item" href="#u5"><div class="toc-num">Ünite 5</div><div class="toc-name">Günlük Rutin ve Saat</div></a>
+<a class="toc-item" href="#u6"><div class="toc-num">Ünite 6</div><div class="toc-name">Yemek ve Restoran</div></a>
+<a class="toc-item" href="#u7"><div class="toc-num">Ünite 7</div><div class="toc-name">Mahalle ve Yön Tarifi</div></a>
+<a class="toc-item" href="#u8"><div class="toc-num">Ünite 8</div><div class="toc-name">Geçmiş Deneyimler ve Yetenekler</div></a>
+</div></div>
+
+<div class="container">
+
+<!-- ==================== ÜNITE 1 ==================== -->
+<div class="unit" id="u1">
+<div class="unit-header">
+<div class="num">Ünite 1</div>
+<h2>Expresar Intenciones · Verbos · Pronombres</h2>
+<div class="topics">Querer fiili · Düzenli fiiller (-ar, -er, -ir) · Kişi zamirleri · Neden belirtme · Artikel · Derecelendirme</div>
+</div>
+
+<div class="card"><h3>🎯 Querer (İstemek) Fiili</h3>
+<table>
+<tr><th>Kişi</th><th>Çekim</th></tr>
+<tr><td>(yo)</td><td class="conjugation"><span class="stem">qu</span><span class="ending">iero</span></td></tr>
+<tr><td>(tú)</td><td class="conjugation"><span class="stem">qu</span><span class="ending">ieres</span></td></tr>
+<tr><td>(él/ella/usted)</td><td class="conjugation"><span class="stem">qu</span><span class="ending">iere</span></td></tr>
+<tr><td>(nosotros/as)</td><td class="conjugation"><span class="stem">quer</span><span class="ending">emos</span></td></tr>
+<tr><td>(vosotros/as)</td><td class="conjugation"><span class="stem">quer</span><span class="ending">éis</span></td></tr>
+<tr><td>(ellos/ellas/ustedes)</td><td class="conjugation"><span class="stem">qu</span><span class="ending">ieren</span></td></tr>
+</table>
+<div class="tip">💡 <strong>Querer + infinitivo:</strong> viajar, aprender idiomas, vivir en España</div>
+<div class="example"><span class="es">¿Qué queréis hacer este fin de semana?</span><br><span class="tr">Bu hafta sonu ne yapmak istiyorsunuz?</span></div>
+</div>
+
+<div class="card"><h3>💬 Hablar de Motivos (Neden Belirtme)</h3>
+<table>
+<tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr>
+<tr><td><span class="key">¿Por qué?</span> + fiil</td><td>Neden sorusu</td><td>¿Por qué estudias español?</td></tr>
+<tr><td><span class="key">Porque</span> + fiil</td><td>Çünkü (cevap)</td><td>Porque quiero vivir en España.</td></tr>
+<tr><td><span class="key">Para</span> + infinitivo</td><td>Amaç (-mek için)</td><td>Para viajar por Latinoamérica.</td></tr>
+<tr><td><span class="key">Por</span> + isim</td><td>Sebep (yüzünden)</td><td>Por mi trabajo.</td></tr>
+</table>
+</div>
+
+<div class="card"><h3>👤 Pronombres Personales de Sujeto (Kişi Zamirleri)</h3>
+<table>
+<tr><th></th><th>Tekil</th><th>Çoğul</th></tr>
+<tr><td>1. kişi</td><td>yo</td><td>nosotros / nosotras</td></tr>
+<tr><td>2. kişi</td><td>tú / usted*</td><td>vosotros / vosotras / ustedes*</td></tr>
+<tr><td>3. kişi</td><td>él / ella</td><td>ellos / ellas</td></tr>
+</table>
+<div class="tip">💡 <strong>Usted / Ustedes</strong> → 3. tekil / 3. çoğul kişi fiil çekimiyle kullanılır.</div>
+</div>
+
+<div class="card"><h3>📝 Presente de Indicativo: Düzenli Fiiller</h3>
+<table>
+<tr><th></th><th>-AR (hablar)</th><th>-ER (comprender)</th><th>-IR (escribir)</th></tr>
+<tr><td>(yo)</td><td>habl<span class="highlight">o</span></td><td>comprend<span class="highlight">o</span></td><td>escrib<span class="highlight">o</span></td></tr>
+<tr><td>(tú)</td><td>habl<span class="highlight">as</span></td><td>comprend<span class="highlight">es</span></td><td>escrib<span class="highlight">es</span></td></tr>
+<tr><td>(él/ella)</td><td>habl<span class="highlight">a</span></td><td>comprend<span class="highlight">e</span></td><td>escrib<span class="highlight">e</span></td></tr>
+<tr><td>(nosotros)</td><td>habl<span class="highlight">amos</span></td><td>comprend<span class="highlight">emos</span></td><td>escrib<span class="highlight">imos</span></td></tr>
+<tr><td>(vosotros)</td><td>habl<span class="highlight">áis</span></td><td>comprend<span class="highlight">éis</span></td><td>escrib<span class="highlight">ís</span></td></tr>
+<tr><td>(ellos)</td><td>habl<span class="highlight">an</span></td><td>comprend<span class="highlight">en</span></td><td>escrib<span class="highlight">en</span></td></tr>
+</table>
+</div>
+
+<div class="card"><h3>🔗 Verbos y Preposiciones (Fiil + Edat)</h3>
+<p>Bu fiillerin hepsi <span class="key">Quiero</span> + fiil yapısıyla kullanılır:</p>
+<table>
+<tr><th>Fiil + Edat</th><th>Kullanım Örnekleri</th></tr>
+<tr><td>conocer</td><td>la ciudad, a mis compañeros</td></tr>
+<tr><td>visitar</td><td>a mis compañeros de clase</td></tr>
+<tr><td>aprender / practicar / estudiar</td><td>español</td></tr>
+<tr><td>descubrir</td><td>la ciudad</td></tr>
+<tr><td>ir <span class="key">a</span></td><td>la playa, al cine, a bailar, de compras</td></tr>
+<tr><td>hacer</td><td>muchas fotos</td></tr>
+<tr><td>salir</td><td>a bailar, con mis compañeros, de noche</td></tr>
+</table>
+<div class="rule">⚠️ Nesne kişi olduğunda <strong>'a'</strong> edatı eklenir: <em>Quiero conocer <strong>a</strong> tu hermano.</em></div>
+</div>
+
+<div class="card"><h3>📰 El Artículo Determinado (Belirli Artikel)</h3>
+<table>
+<tr><th></th><th>Tekil</th><th>Çoğul</th></tr>
+<tr><td>Eril</td><td><span class="key">el</span> pueblo / museo / curso</td><td><span class="key">los</span> pueblos / museos / cursos</td></tr>
+<tr><td>Dişil</td><td><span class="key">la</span> playa / fiesta / discoteca</td><td><span class="key">las</span> playas / fiestas / discotecas</td></tr>
+</table>
+<div class="tip">💡 <strong>-o</strong> ile biten isimler genelde eril, <strong>-a</strong> ile bitenler dişildir. Ama istisnalar var: <em>el idioma, el sofá, la mano, la moto</em></div>
+</div>
+
+<div class="card"><h3>📊 Graduar (Derecelendirme)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">(muy) bien</span><span class="tr">çok iyi</span></div>
+<div class="vocab-item"><span class="es">bastante bien</span><span class="tr">oldukça iyi</span></div>
+<div class="vocab-item"><span class="es">un poco</span><span class="tr">biraz</span></div>
+<div class="vocab-item"><span class="es">regular</span><span class="tr">idare eder</span></div>
+<div class="vocab-item"><span class="es">(muy) mal</span><span class="tr">çok kötü</span></div>
+<div class="vocab-item"><span class="es">nada de</span><span class="tr">hiç</span></div>
+</div>
+<div class="example"><span class="es">Hablo inglés muy bien. Comprendo un poco el portugués. No hablo nada de ruso.</span></div>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 2 ==================== -->
+<div class="unit" id="u2">
+<div class="unit-header">
+<div class="num">Ünite 2</div>
+<h2>Describir Lugares · El Clima · Hay / Estar</h2>
+<div class="topics">Ser + sıfat · Estar (konum) · Hay (varlık) · Belirsiz artikel · Cuantificadores · Concordancia · Üstünlük derecesi</div>
+</div>
+
+<div class="card"><h3>🏛️ Describir y Definir (Tanımlama)</h3>
+<h4>SER + Adjetivo</h4>
+<div class="example"><span class="es">Perú es muy bonito. Los peruanos son muy amables.</span></div>
+<h4>SER + Sustantivo</h4>
+<div class="example"><span class="es">México es un país muy turístico. Las rancheras son canciones típicas mexicanas.</span></div>
+</div>
+
+<div class="card"><h3>📍 Expresar Ubicación: ESTAR (Konum)</h3>
+<table>
+<tr><th>Kişi</th><th>Estar</th></tr>
+<tr><td>(yo)</td><td>estoy</td></tr>
+<tr><td>(tú)</td><td>estás</td></tr>
+<tr><td>(él/ella/usted)</td><td>está</td></tr>
+<tr><td>(nosotros)</td><td>estamos</td></tr>
+<tr><td>(vosotros)</td><td>estáis</td></tr>
+<tr><td>(ellos/ustedes)</td><td>están</td></tr>
+</table>
+<div class="example"><span class="es">La Giralda está en Sevilla. Las islas Cíes están en Galicia.</span></div>
+</div>
+
+<div class="card"><h3>🔎 Expresar Existencia: HAY (Var / Yok)</h3>
+<div class="example">
+<span class="es">En Asturias <strong>hay</strong> muchas montañas.</span><br>
+<span class="es">En Paraguay <strong>hay</strong> dos lenguas oficiales.</span><br>
+<span class="es">En España <strong>no hay</strong> petróleo.</span><br>
+<span class="es">En Barcelona <strong>hay</strong> un estadio de fútbol muy grande.</span>
+</div>
+<div class="rule">⚠️ <strong>Hay + un/una/unos/unas</strong> kullanılır. <s>Hay el lago</s> → <strong>Hay un lago.</strong><br>
+<s>En Lima está una catedral.</s> → <strong>En Lima hay una catedral.</strong></div>
+</div>
+
+<div class="card"><h3>🌤️ El Clima (İklim / Hava Durumu)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Hace calor / frío</span><span class="tr">Sıcak / Soğuk</span></div>
+<div class="vocab-item"><span class="es">Hace viento</span><span class="tr">Rüzgârlı</span></div>
+<div class="vocab-item"><span class="es">Está nublado</span><span class="tr">Bulutlu</span></div>
+<div class="vocab-item"><span class="es">Llueve</span><span class="tr">Yağmur yağıyor</span></div>
+<div class="vocab-item"><span class="es">Nieva</span><span class="tr">Kar yağıyor</span></div>
+<div class="vocab-item"><span class="es">El clima es tropical</span><span class="tr">İklim tropikal</span></div>
+</div>
+</div>
+
+<div class="card"><h3>📦 Artículos Indeterminados (Belirsiz Artikeller)</h3>
+<table>
+<tr><th></th><th>Tekil</th><th>Çoğul</th></tr>
+<tr><td>Eril</td><td><span class="key">un</span> lago</td><td><span class="key">unos</span> vinos</td></tr>
+<tr><td>Dişil</td><td><span class="key">una</span> comida</td><td><span class="key">unas</span> playas</td></tr>
+</table>
+</div>
+
+<div class="card"><h3>🔢 Cuantificadores (Niceleyiciler)</h3>
+<table>
+<tr><th>Eril</th><th>Dişil</th></tr>
+<tr><td>mucho café</td><td>mucha contaminación</td></tr>
+<tr><td>muchos tipos</td><td>muchas ciudades</td></tr>
+</table>
+<div class="tip">💡 <strong>Muy + sıfat:</strong> muy bonito/a. <strong>Verbo + mucho:</strong> Llueve mucho, Nieva mucho.</div>
+</div>
+
+<div class="card"><h3>📐 Concordancia (Uyum)</h3>
+<table>
+<tr><th></th><th>Tekil Eril</th><th>Tekil Dişil</th><th>Çoğul Eril</th><th>Çoğul Dişil</th></tr>
+<tr><td>Belirsiz</td><td>un lugar turístico</td><td>una playa turística</td><td>unos lugares turísticos</td><td>unas playas turísticas</td></tr>
+</table>
+<div class="tip">💡 <strong>-e</strong> veya ünsüz ile biten sıfatlar cinsiyete göre değişmez: <em>un país <strong>grande</strong>, una ciudad <strong>grande</strong></em></div>
+</div>
+
+<div class="card"><h3>🏆 El Superlativo (Üstünlük Derecesi)</h3>
+<div class="example">
+<span class="es">El Prado <strong>es</strong> el museo <strong>más</strong> famoso de Madrid.</span><br>
+<span class="es">El Everest y el K2 <strong>son</strong> las montañas <strong>más</strong> altas del mundo.</span>
+</div>
+<p>Yapı: <span class="key">el/la/los/las + más + sıfat + de</span></p>
+</div>
+
+<div class="card"><h3>❓ Preguntar y Responder</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">¿Cómo es el clima?</span><span class="tr">İklim nasıl?</span></div>
+<div class="vocab-item"><span class="es">¿Dónde está...?</span><span class="tr">Nerede?</span></div>
+<div class="vocab-item"><span class="es">¿Cuántos habitantes hay?</span><span class="tr">Kaç kişi var?</span></div>
+<div class="vocab-item"><span class="es">¿Qué es el mate?</span><span class="tr">Mate nedir?</span></div>
+<div class="vocab-item"><span class="es">¿Cuál es la capital?</span><span class="tr">Başkent hangisi?</span></div>
+<div class="vocab-item"><span class="es">¿Cuáles son los países?</span><span class="tr">Ülkeler hangileri?</span></div>
+</div>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 3 ==================== -->
+<div class="unit" id="u3">
+<div class="unit-header">
+<div class="num">Ünite 3</div>
+<h2>Numerales · Colores · Demostrativos · Tener que</h2>
+<div class="topics">Sayılar (100-1.000.000.000) · Renkler · İşaret sıfatları · Qué/Cuál · Tener que + infinitivo · Preferir · Ir</div>
+</div>
+
+<div class="card"><h3>🔢 Numerales (Sayılar)</h3>
+<table>
+<tr><th>Sayı</th><th>İspanyolca</th><th>Sayı</th><th>İspanyolca</th></tr>
+<tr><td>100</td><td>cien</td><td>1.000</td><td>mil</td></tr>
+<tr><td>101</td><td>ciento uno/a</td><td>2.000</td><td>dos mil</td></tr>
+<tr><td>200</td><td>doscientos/as</td><td>10.000</td><td>diez mil</td></tr>
+<tr><td>300</td><td>trescientos/as</td><td>100.000</td><td>cien mil</td></tr>
+<tr><td>400</td><td>cuatrocientos/as</td><td>200.000</td><td>doscientos/as mil</td></tr>
+<tr><td>500</td><td><span class="warn">quinientos/as</span></td><td>1.000.000</td><td>un millón</td></tr>
+<tr><td>700</td><td><span class="warn">setecientos/as</span></td><td>2.000.000</td><td>dos millones</td></tr>
+<tr><td>900</td><td><span class="warn">novecientos/as</span></td><td>1.000.000.000</td><td>mil millones</td></tr>
+</table>
+<div class="rule">⚠️ İsimden önce: <strong>ciento un</strong> euros (cien değil). 500, 700, 900 düzensizdir!</div>
+</div>
+
+<div class="card"><h3>🎨 Léxico: Colores (Renkler)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">blanco/a/os/as</span><span class="tr">beyaz</span></div>
+<div class="vocab-item"><span class="es">negro/a/os/as</span><span class="tr">siyah</span></div>
+<div class="vocab-item"><span class="es">rojo/a/os/as</span><span class="tr">kırmızı</span></div>
+<div class="vocab-item"><span class="es">amarillo/a/os/as</span><span class="tr">sarı</span></div>
+<div class="vocab-item"><span class="es">azul/es</span><span class="tr">mavi</span></div>
+<div class="vocab-item"><span class="es">verde/s</span><span class="tr">yeşil</span></div>
+<div class="vocab-item"><span class="es">naranja/s</span><span class="tr">turuncu</span></div>
+<div class="vocab-item"><span class="es">rosa/s</span><span class="tr">pembe</span></div>
+<div class="vocab-item"><span class="es">gris/es</span><span class="tr">gri</span></div>
+<div class="vocab-item"><span class="es">marrón/ones</span><span class="tr">kahverengi</span></div>
+<div class="vocab-item"><span class="es">lila/s</span><span class="tr">mor</span></div>
+<div class="vocab-item"><span class="es">beis</span><span class="tr">bej</span></div>
+</div>
+</div>
+
+<div class="card"><h3>👆 Demostrativos (İşaret Sıfatları ve Zamirleri)</h3>
+<table>
+<tr><th>Sıfat (isimle)</th><th>Zamir (isimsiz)</th><th>Nötr zamir</th></tr>
+<tr><td><span class="key">este</span> jersey</td><td>este</td><td rowspan="4" style="text-align:center;vertical-align:middle"><span class="key">esto</span><br>(bu şey)</td></tr>
+<tr><td><span class="key">esta</span> camiseta</td><td>esta</td></tr>
+<tr><td><span class="key">estos</span> zapatos</td><td>estos</td></tr>
+<tr><td><span class="key">estas</span> sandalias</td><td>estas</td></tr>
+</table>
+<div class="example"><span class="es">¡Este jersey es precioso! — Pues yo prefiero <strong>este</strong>.</span></div>
+</div>
+
+<div class="card"><h3>📌 Expresar Necesidad: TENER QUE (Gereklilik)</h3>
+<table>
+<tr><th>Kişi</th><th>Tener</th><th></th></tr>
+<tr><td>(yo)</td><td>tengo</td><td rowspan="6">que + infinitivo<br><em>que llevar, que estudiar...</em></td></tr>
+<tr><td>(tú)</td><td>tienes</td></tr>
+<tr><td>(él/ella/usted)</td><td>tiene</td></tr>
+<tr><td>(nosotros)</td><td>tenemos</td></tr>
+<tr><td>(vosotros)</td><td>tenéis</td></tr>
+<tr><td>(ellos/ustedes)</td><td>tienen</td></tr>
+</table>
+<div class="example"><span class="es">Tengo que llevar un regalo.</span> <span class="tr">Bir hediye götürmem gerekiyor.</span></div>
+</div>
+
+<div class="card"><h3>🔄 Verbos Irregulares: Preferir & Ir</h3>
+<table>
+<tr><th></th><th>Preferir (e→ie)</th><th>Ir</th></tr>
+<tr><td>(yo)</td><td>pref<span class="highlight">ie</span>ro</td><td>voy</td></tr>
+<tr><td>(tú)</td><td>pref<span class="highlight">ie</span>res</td><td>vas</td></tr>
+<tr><td>(él/ella)</td><td>pref<span class="highlight">ie</span>re</td><td>va</td></tr>
+<tr><td>(nosotros)</td><td>preferimos</td><td>vamos</td></tr>
+<tr><td>(vosotros)</td><td>preferís</td><td>vais</td></tr>
+<tr><td>(ellos)</td><td>pref<span class="highlight">ie</span>ren</td><td>van</td></tr>
+</table>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 4 ==================== -->
+<div class="unit" id="u4">
+<div class="unit-header">
+<div class="num">Ünite 4</div>
+<h2>Aspecto Físico · Carácter · Gustos · Posesivos</h2>
+<div class="topics">Fiziksel görünüm (ser/tener) · Karakter sıfatları · Gustar fiili · Beğeni ifadeleri · İyelik sıfatları · Aile</div>
+</div>
+
+<div class="card"><h3>👤 Aspecto Físico (Fiziksel Görünüm)</h3>
+<h4>ES + sıfat (ser fiili)</h4>
+<p>guapo/a, feo/a, alto/a, bajito/a, delgado/a, gordito/a, normal, moreno/a, rubio/a</p>
+<h4>TIENE + isim (tener fiili)</h4>
+<p>el pelo rubio/castaño/negro/gris/blanco/corto/largo/liso/rizado, barba, bigote, los ojos negros/marrones/verdes/azules</p>
+<div class="rule">⚠️ <s>Tiene su pelo rubio</s> → <strong>Tiene el pelo rubio.</strong> (Artikel kullanılır, iyelik sıfatı değil)</div>
+<div class="tip">💡 <strong>"Un poco"</strong> sadece olumsuz sıfatlarla: <em>Es un poco gordo.</em> (bir şeyin biraz fazla olduğunu belirtir)</div>
+</div>
+
+<div class="card"><h3>😊 Carácter (Karakter)</h3>
+<h4>ES / Parece + sıfat</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">divertido/a</span><span class="tr">eğlenceli</span></div>
+<div class="vocab-item"><span class="es">aburrido/a</span><span class="tr">sıkıcı</span></div>
+<div class="vocab-item"><span class="es">abierto/a</span><span class="tr">açık/dışa dönük</span></div>
+<div class="vocab-item"><span class="es">cerrado/a</span><span class="tr">kapalı/içe dönük</span></div>
+<div class="vocab-item"><span class="es">simpático/a</span><span class="tr">sempatik</span></div>
+<div class="vocab-item"><span class="es">tímido/a</span><span class="tr">utangaç</span></div>
+<div class="vocab-item"><span class="es">inteligente</span><span class="tr">zeki</span></div>
+<div class="vocab-item"><span class="es">alegre</span><span class="tr">neşeli</span></div>
+<div class="vocab-item"><span class="es">agradable</span><span class="tr">hoş/sevimli</span></div>
+<div class="vocab-item"><span class="es">sociable</span><span class="tr">sosyal</span></div>
+<div class="vocab-item"><span class="es">majo/a</span><span class="tr">tatlı/hoş</span></div>
+<div class="vocab-item"><span class="es">serio/a</span><span class="tr">ciddi</span></div>
+</div>
+<div class="example"><span class="es">¿Qué tal la nueva profesora? — Bien, parece bastante maja.</span></div>
+</div>
+
+<div class="card"><h3>❤️ El Verbo GUSTAR (Beğeni Fiili)</h3>
+<table>
+<tr><th>Kişi</th><th>Zamir</th><th>Tekil isim / fiil</th><th>Çoğul isim</th></tr>
+<tr><td>(A mí)</td><td><span class="key">me</span></td><td rowspan="6"><strong>gusta</strong><br>el cine, ir al cine</td><td rowspan="6"><strong>gustan</strong><br>las películas de acción</td></tr>
+<tr><td>(A ti)</td><td><span class="key">te</span></td></tr>
+<tr><td>(A él/ella/usted)</td><td><span class="key">le</span></td></tr>
+<tr><td>(A nosotros/as)</td><td><span class="key">nos</span></td></tr>
+<tr><td>(A vosotros/as)</td><td><span class="key">os</span></td></tr>
+<tr><td>(A ellos/ellas/ustedes)</td><td><span class="key">les</span></td></tr>
+</table>
+<div class="rule">⚠️ <s>Me gusta cine</s> → <strong>Me gusta el cine.</strong> (Artikel zorunlu!)</div>
+<div class="rule">⚠️ <strong>Encanta/n</strong> ile <strong>mucho</strong> kullanılmaz: <s>Me encanta mucho</s> → <strong>Me encanta</strong></div>
+</div>
+
+<div class="card"><h3>🔄 Contrastar Gustos (Beğeni Karşılaştırma)</h3>
+<table>
+<tr><th></th><th>Olumlu → Olumlu</th><th>Olumsuz → Olumsuz</th></tr>
+<tr><td>Katılıyorum</td><td>😊 <span class="highlight">A mí también.</span></td><td>😊 <span class="highlight">A mí tampoco.</span></td></tr>
+<tr><td>Katılmıyorum</td><td>😞 <span class="warn">A mí no.</span></td><td>😞 <span class="warn">A mí sí.</span></td></tr>
+</table>
+<div class="example">
+<span class="es">— Me encanta el golf. — <strong>A mí también.</strong></span> <span class="tr">(Ben de severim)</span><br>
+<span class="es">— No me gusta el golf. — <strong>A mí tampoco.</strong></span> <span class="tr">(Ben de sevmem)</span><br>
+<span class="es">— Me gusta bailar. — <strong>A mí no.</strong></span> <span class="tr">(Ben sevmem)</span><br>
+<span class="es">— No me gusta la política. — <strong>A mí sí.</strong></span> <span class="tr">(Ben severim)</span>
+</div>
+</div>
+
+<div class="card"><h3>🏠 Los Posesivos (İyelik Sıfatları)</h3>
+<table>
+<tr><th></th><th>Tekil</th><th>Çoğul</th></tr>
+<tr><td>1. kişi (benim)</td><td><span class="key">mi</span> padre / madre</td><td><span class="key">mis</span> hermanos / hermanas</td></tr>
+<tr><td>2. kişi (senin)</td><td><span class="key">tu</span> padre / madre</td><td><span class="key">tus</span> hermanos / hermanas</td></tr>
+<tr><td>3. kişi (onun)</td><td><span class="key">su</span> padre / madre</td><td><span class="key">sus</span> hermanos / hermanas</td></tr>
+</table>
+<div class="tip">💡 İyelik sıfatları cinsiyete göre değişmez: <strong>mi</strong> amigo, <strong>mi</strong> amiga (ikisi de "mi")</div>
+<div class="tip">💡 İspanyolcada iyelik sıfatı sahip olana değil, <strong>sahip olunan nesneye</strong> uyum sağlar: Sara vive con <strong>sus</strong> padres. (çoğul çünkü "padres" çoğul)</div>
+</div>
+
+<div class="card"><h3>👨‍👩‍👧‍👦 Léxico: Familia (Aile)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">madre + padre</span><span class="tr">= padres</span></div>
+<div class="vocab-item"><span class="es">hijo + hija</span><span class="tr">= hijos</span></div>
+<div class="vocab-item"><span class="es">abuelo + abuela</span><span class="tr">= abuelos</span></div>
+<div class="vocab-item"><span class="es">hermano + hermana</span><span class="tr">= hermanos</span></div>
+<div class="vocab-item"><span class="es">exmarido / exmujer</span><span class="tr">eski eş</span></div>
+<div class="vocab-item"><span class="es">novio/a, pareja</span><span class="tr">sevgili, partner</span></div>
+</div>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 5 ==================== -->
+<div class="unit" id="u5">
+<div class="unit-header">
+<div class="num">Ünite 5</div>
+<h2>Los Días · La Hora · Verbos Reflexivos · Frecuencia</h2>
+<div class="topics">Haftanın günleri · Saat · Günün bölümleri · Sıralama · Sıklık · Dönüşlü fiiller · Düzensiz fiiller</div>
+</div>
+
+<div class="card"><h3>📅 Los Días de la Semana</h3>
+<p><span class="key">lunes</span> · <span class="key">martes</span> · <span class="key">miércoles</span> · <span class="key">jueves</span> · <span class="key">viernes</span> · <span class="key">sábado</span> · <span class="key">domingo</span></p>
+<p><strong>sábado + domingo</strong> → fin de semana (hafta sonu)</p>
+</div>
+
+<div class="card"><h3>🕐 La Hora (Saat)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">La una en punto</span><span class="tr">1:00</span></div>
+<div class="vocab-item"><span class="es">Las dos y diez</span><span class="tr">2:10</span></div>
+<div class="vocab-item"><span class="es">Las cuatro y cuarto</span><span class="tr">4:15</span></div>
+<div class="vocab-item"><span class="es">Las seis y media</span><span class="tr">6:30</span></div>
+<div class="vocab-item"><span class="es">Las ocho menos veinte</span><span class="tr">7:40</span></div>
+<div class="vocab-item"><span class="es">Las diez menos cuarto</span><span class="tr">9:45</span></div>
+</div>
+<h4>Günün Bölümleri</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">de la mañana</span><span class="tr">sabah (06:00)</span></div>
+<div class="vocab-item"><span class="es">del mediodía</span><span class="tr">öğlen (12:00)</span></div>
+<div class="vocab-item"><span class="es">de la tarde</span><span class="tr">öğleden sonra (18:30)</span></div>
+<div class="vocab-item"><span class="es">de la noche</span><span class="tr">gece (22:00)</span></div>
+</div>
+</div>
+
+<div class="card"><h3>☀️ Situar en el Día (Gün İçinde Konumlandırma)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Por la mañana</span><span class="tr">Sabahları</span></div>
+<div class="vocab-item"><span class="es">A / Al mediodía</span><span class="tr">Öğlen</span></div>
+<div class="vocab-item"><span class="es">Por la tarde</span><span class="tr">Öğleden sonra</span></div>
+<div class="vocab-item"><span class="es">Por la noche</span><span class="tr">Geceleri</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🔗 Secuenciar Acciones (Eylemleri Sıralama)</h3>
+<p><span class="key">Primero</span> → <span class="key">Después</span> → <span class="key">Luego</span></p>
+<div class="example"><span class="es">Yo, <strong>primero</strong>, voy al baño y <strong>después</strong> me ducho. <strong>Luego</strong> me visto.</span></div>
+<p><span class="key">Después de</span> + infinitivo: Me lavo los dientes <strong>después de</strong> comer.</p>
+<p><span class="key">Antes de</span> + infinitivo: Me ducho siempre <strong>antes de</strong> desayunar.</p>
+</div>
+
+<div class="card"><h3>🔄 Expresar Frecuencia (Sıklık İfadeleri)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Todos los días</span><span class="tr">Her gün</span></div>
+<div class="vocab-item"><span class="es">Todas las semanas</span><span class="tr">Her hafta</span></div>
+<div class="vocab-item"><span class="es">Una vez a la semana</span><span class="tr">Haftada bir</span></div>
+<div class="vocab-item"><span class="es">Dos veces al mes</span><span class="tr">Ayda iki</span></div>
+<div class="vocab-item"><span class="es">Normalmente</span><span class="tr">Genellikle</span></div>
+<div class="vocab-item"><span class="es">(Casi) siempre</span><span class="tr">(Neredeyse) her zaman</span></div>
+<div class="vocab-item"><span class="es">A menudo</span><span class="tr">Sık sık</span></div>
+<div class="vocab-item"><span class="es">A veces</span><span class="tr">Bazen</span></div>
+<div class="vocab-item"><span class="es">(Casi) nunca</span><span class="tr">(Neredeyse) hiç</span></div>
+<div class="vocab-item"><span class="es">Los viernes / Los sábados</span><span class="tr">Cumaları / Cumartesi</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🪞 Verbos Reflexivos (Dönüşlü Fiiller)</h3>
+<table>
+<tr><th>Kişi</th><th>Levantarse (kalkmak)</th></tr>
+<tr><td>(yo)</td><td><span class="key">me</span> levanto</td></tr>
+<tr><td>(tú)</td><td><span class="key">te</span> levantas</td></tr>
+<tr><td>(él/ella/usted)</td><td><span class="key">se</span> levanta</td></tr>
+<tr><td>(nosotros)</td><td><span class="key">nos</span> levantamos</td></tr>
+<tr><td>(vosotros)</td><td><span class="key">os</span> levantáis</td></tr>
+<tr><td>(ellos/ustedes)</td><td><span class="key">se</span> levantan</td></tr>
+</table>
+<p>Diğer dönüşlü fiiller: <em>despertarse, acostarse, vestirse, ducharse</em></p>
+</div>
+
+<div class="card"><h3>⚡ Verbos Irregulares en Presente</h3>
+<table>
+<tr><th>O → UE</th><th>E → IE</th><th>E → I</th><th>1. kişi özel</th></tr>
+<tr><td><span class="highlight">volver</span><br>vuelvo, vuelves,<br>vuelve, volvemos,<br>volvéis, vuelven</td>
+<td><span class="highlight">empezar</span><br>empiezo, empiezas,<br>empieza, empezamos,<br>empezáis, empiezan</td>
+<td><span class="highlight">vestirse</span><br>me visto, te vistes,<br>se viste, nos vestimos,<br>os vestís, se visten</td>
+<td><span class="highlight">hacer</span><br>hago, haces,<br>hace, hacemos,<br>hacéis, hacen</td></tr>
+<tr><td>dormir, acostarse, poder</td><td>preferir, querer, despertarse</td><td>pedir, servir</td><td>venir (vengo), poner (pongo), salir (salgo)</td></tr>
+</table>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 6 ==================== -->
+<div class="unit" id="u6">
+<div class="unit-header">
+<div class="num">Ünite 6</div>
+<h2>Comida · Bares y Restaurantes · Poner / Traer / SE</h2>
+<div class="topics">Yemek bilgisi · Günün öğünleri · Restoranda sipariş · Eşlik eden yiyecekler · Poner/Traer fiilleri · SE yapısı</div>
+</div>
+
+<div class="card"><h3>🍽️ Las Comidas del Día (Günün Öğünleri)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">el desayuno → desayunar</span><span class="tr">kahvaltı</span></div>
+<div class="vocab-item"><span class="es">la comida / el almuerzo → comer / almorzar</span><span class="tr">öğle yemeği</span></div>
+<div class="vocab-item"><span class="es">la merienda → merendar</span><span class="tr">ikindi atıştırması</span></div>
+<div class="vocab-item"><span class="es">la cena → cenar</span><span class="tr">akşam yemeği</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🍖 Pedir y Dar Información sobre Comida</h3>
+<div class="example">
+<span class="es">— ¿Qué es "merluza"? — Un pescado.</span><br>
+<span class="es">— ¿La merluza es carne o pescado? — Pescado.</span><br>
+<span class="es">— El gazpacho, ¿qué lleva? — Lleva tomate, pepino, pimiento, ajo, cebolla, agua, aceite, sal, vinagre y pan.</span>
+</div>
+<h4>Acompañamiento (Garnitür)</h4>
+<p><span class="key">Con</span> patatas / arroz / ensalada / verduras</p>
+<div class="example"><span class="es">— ¿El pollo va con acompañamiento? — Sí, va con ensalada o con patatas.</span></div>
+</div>
+
+<div class="card"><h3>🍷 Bares y Restaurantes (Restoran İfadeleri)</h3>
+<h4>Garson (Camareros)</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">¿Qué desea/n?</span><span class="tr">Ne arzu edersiniz?</span></div>
+<div class="vocab-item"><span class="es">¿Qué le/les pongo?</span><span class="tr">Ne koyayım?</span></div>
+<div class="vocab-item"><span class="es">¿Para beber?</span><span class="tr">İçecek?</span></div>
+<div class="vocab-item"><span class="es">¿Alguna cosa de postre?</span><span class="tr">Tatlı ister misiniz?</span></div>
+</div>
+<h4>Müşteri (Clientes)</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">De primero, sopa...</span><span class="tr">İlk yemek olarak...</span></div>
+<div class="vocab-item"><span class="es">De segundo, pollo al horno.</span><span class="tr">İkinci olarak...</span></div>
+<div class="vocab-item"><span class="es">Perdone, ¿me pone otra agua?</span><span class="tr">Bir su daha alabilir miyim?</span></div>
+<div class="vocab-item"><span class="es">La cuenta, por favor.</span><span class="tr">Hesap lütfen.</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🔧 Poner y Traer Fiilleri</h3>
+<table>
+<tr><th></th><th>Poner</th><th>Traer</th></tr>
+<tr><td>(yo)</td><td><span class="highlight">pongo</span></td><td><span class="highlight">traigo</span></td></tr>
+<tr><td>(tú)</td><td>pones</td><td>traes</td></tr>
+<tr><td>(él/ella)</td><td>pone</td><td>trae</td></tr>
+<tr><td>(nosotros)</td><td>ponemos</td><td>traemos</td></tr>
+<tr><td>(vosotros)</td><td>ponéis</td><td>traéis</td></tr>
+<tr><td>(ellos)</td><td>ponen</td><td>traen</td></tr>
+</table>
+</div>
+
+<div class="card"><h3>🌐 La Forma Impersonal con SE (Kişisiz Yapı)</h3>
+<p>Yapı: <span class="key">SE + 3. kişi tekil/çoğul</span></p>
+<div class="example">
+<span class="es">En mi casa <strong>se cena</strong> a las nueve y media.</span> <span class="tr">(Evimizde 9:30'da yenir)</span><br>
+<span class="es">En España <strong>se come</strong> mucho pescado.</span> <span class="tr">(İspanya'da çok balık yenir)</span><br>
+<span class="es">En Venezuela <strong>se beben</strong> muchos zumos.</span> <span class="tr">(Venezuela'da çok meyve suyu içilir)</span>
+</div>
+<div class="tip">💡 Çoğul isim → SE + 3. çoğul: <em>se <strong>beben</strong> muchos zumos</em></div>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 7 ==================== -->
+<div class="unit" id="u7">
+<div class="unit-header">
+<div class="num">Ünite 7</div>
+<h2>Cuantificadores · Direcciones · El Barrio</h2>
+<div class="topics">Niceleyiciler (tekil/çoğul) · Yön sorma · Yön tarifi · Mahalle beğenisi</div>
+</div>
+
+<div class="card"><h3>🔢 Cuantificadores (Niceleyiciler - Detaylı)</h3>
+<table>
+<tr><th colspan="2">TEKİL</th></tr>
+<tr><th>Eril</th><th>Dişil</th></tr>
+<tr><td>ningún parque</td><td>ninguna plaza</td></tr>
+<tr><td>poco tráfico</td><td>poca gente</td></tr>
+<tr><td>un parque</td><td>una plaza</td></tr>
+<tr><td>algún parque</td><td>alguna plaza</td></tr>
+<tr><td colspan="2" style="text-align:center">bastante tráfico / gente</td></tr>
+<tr><td>mucho tráfico</td><td>mucha gente</td></tr>
+</table>
+<table>
+<tr><th colspan="2">ÇOĞUL</th></tr>
+<tr><th>Eril</th><th>Dişil</th></tr>
+<tr><td>pocos parques</td><td>pocas plazas</td></tr>
+<tr><td>algunos parques</td><td>algunas plazas</td></tr>
+<tr><td>varios parques</td><td>varias plazas</td></tr>
+<tr><td colspan="2" style="text-align:center">bastantes parques / plazas</td></tr>
+<tr><td>muchos parques</td><td>muchas plazas</td></tr>
+</table>
+</div>
+
+<div class="card"><h3>❓ Pedir Información sobre Direcciones (Yön Sorma)</h3>
+<div class="example">
+<span class="es"><strong>Perdona/e,</strong></span><br>
+<span class="es">— ¿sabes/sabe si hay una farmacia <strong>(por) aquí cerca</strong>?</span><br>
+<span class="es">— ¿está muy lejos de aquí el estadio de fútbol?</span><br>
+<span class="es">— ¿dónde está la parada de metro?</span><br>
+<span class="es">— ¿la biblioteca está en esta calle?</span>
+</div>
+</div>
+
+<div class="card"><h3>📍 Dar Información sobre Direcciones (Yön Tarifi)</h3>
+<h4>Mesafe</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Está muy lejos</span><span class="tr">Çok uzak</span></div>
+<div class="vocab-item"><span class="es">Está bastante lejos</span><span class="tr">Oldukça uzak</span></div>
+<div class="vocab-item"><span class="es">Está un poco lejos</span><span class="tr">Biraz uzak</span></div>
+<div class="vocab-item"><span class="es">Está bastante cerca</span><span class="tr">Oldukça yakın</span></div>
+<div class="vocab-item"><span class="es">Está muy cerca</span><span class="tr">Çok yakın</span></div>
+<div class="vocab-item"><span class="es">Está aquí al lado</span><span class="tr">Hemen yanında</span></div>
+<div class="vocab-item"><span class="es">Está aquí mismo</span><span class="tr">Tam burada</span></div>
+<div class="vocab-item"><span class="es">A 20 minutos a pie</span><span class="tr">Yürüyerek 20 dk</span></div>
+</div>
+<h4>Yönlendirme</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Todo recto</span><span class="tr">Düz ileri</span></div>
+<div class="vocab-item"><span class="es">A la derecha</span><span class="tr">Sağa</span></div>
+<div class="vocab-item"><span class="es">A la izquierda</span><span class="tr">Sola</span></div>
+<div class="vocab-item"><span class="es">Al lado de...</span><span class="tr">Yanında</span></div>
+<div class="vocab-item"><span class="es">Al final de la calle</span><span class="tr">Sokağın sonunda</span></div>
+<div class="vocab-item"><span class="es">En la esquina</span><span class="tr">Köşede</span></div>
+<div class="vocab-item"><span class="es">En la plaza</span><span class="tr">Meydanda</span></div>
+<div class="vocab-item"><span class="es">En la avenida</span><span class="tr">Caddede</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🏘️ Expresar Gustos: Resaltar un Aspecto (Mahalle Beğenisi)</h3>
+<div class="example">
+<span class="es">Lo que <strong>más</strong> me gusta de mi barrio <strong>es</strong> la gente.</span><br>
+<span class="es">Lo que <strong>menos</strong> me gusta de mi barrio <strong>es que</strong> hay pocas zonas verdes.</span>
+</div>
+<p>Yapı: <span class="key">Lo que más/menos me gusta es/son + isim</span> veya <span class="key">es que + cümle</span></p>
+</div>
+</div>
+
+<!-- ==================== ÜNITE 8 ==================== -->
+<div class="unit" id="u8">
+<div class="unit-header">
+<div class="num">Ünite 8</div>
+<h2>Pretérito Perfecto · Participio · Saber / Poder</h2>
+<div class="topics">Geçmiş deneyimler · Geçmiş zaman ortacı (participio) · Sıklık ifadeleri · Saber/Poder fiilleri · Karakter sıfatlarında cinsiyet</div>
+</div>
+
+<div class="card"><h3>📜 Pretérito Perfecto (Yakın Geçmiş Zaman)</h3>
+<p>Yapı: <span class="key">HABER (presente) + Participio</span></p>
+<table>
+<tr><th>Kişi</th><th>Haber</th><th></th></tr>
+<tr><td>(yo)</td><td>he</td><td rowspan="6">estado / tenido / vivido</td></tr>
+<tr><td>(tú)</td><td>has</td></tr>
+<tr><td>(él/ella/usted)</td><td>ha</td></tr>
+<tr><td>(nosotros)</td><td>hemos</td></tr>
+<tr><td>(vosotros)</td><td>habéis</td></tr>
+<tr><td>(ellos/ustedes)</td><td>han</td></tr>
+</table>
+<div class="tip">💡 Bu zaman, ne zaman olduğunu belirtmeden geçmiş deneyimleri anlatmak için kullanılır.</div>
+<div class="example"><span class="es">He viajado por todo el mundo. ¡Qué suerte!</span> <span class="tr">Bütün dünyayı gezdim. Ne şans!</span></div>
+</div>
+
+<div class="card"><h3>📋 El Participio (Geçmiş Zaman Ortacı)</h3>
+<table>
+<tr><th>-AR → -ADO</th><th>-ER/-IR → -IDO</th><th>Düzensizler</th></tr>
+<tr><td>viajado, estudiado, enamorado, gustado, hablado, estado, escuchado</td>
+<td>conocido, tenido, leído, comido, salido, vivido, ido</td>
+<td><span class="warn">hecho, dicho, escrito, puesto, compuesto, vuelto, roto</span></td></tr>
+</table>
+</div>
+
+<div class="card"><h3>🔁 Expresiones de Frecuencia (Pretérito Perfecto ile)</h3>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">muchas veces</span><span class="tr">birçok kez</span></div>
+<div class="vocab-item"><span class="es">varias veces</span><span class="tr">birkaç kez</span></div>
+<div class="vocab-item"><span class="es">tres veces</span><span class="tr">üç kez</span></div>
+<div class="vocab-item"><span class="es">un par de veces</span><span class="tr">iki kez</span></div>
+<div class="vocab-item"><span class="es">alguna vez</span><span class="tr">bir keresinde</span></div>
+<div class="vocab-item"><span class="es">una vez</span><span class="tr">bir kez</span></div>
+<div class="vocab-item"><span class="es">nunca</span><span class="tr">hiç</span></div>
+<div class="vocab-item"><span class="es"></span><span class="tr"></span></div>
+</div>
+<div class="example"><span class="es">¿Has estado alguna vez en Latinoamérica? — Sí, he estado muchas veces en Argentina.</span></div>
+<div class="rule">⚠️ <strong>Nunca</strong> he estado en Japón. = <strong>No</strong> he estado <strong>nunca</strong> en Japón. (İkisi de aynı anlam)</div>
+</div>
+
+<div class="card"><h3>💪 Saber y Poder (Yetenek ve Olasılık)</h3>
+<table>
+<tr><th></th><th>Saber (bilmek)</th><th>Poder (yapabilmek)</th></tr>
+<tr><td>(yo)</td><td><span class="highlight">sé</span></td><td><span class="highlight">puedo</span></td></tr>
+<tr><td>(tú)</td><td>sabes</td><td>puedes</td></tr>
+<tr><td>(él/ella)</td><td>sabe</td><td>puede</td></tr>
+<tr><td>(nosotros)</td><td>sabemos</td><td>podemos</td></tr>
+<tr><td>(vosotros)</td><td>sabéis</td><td>podéis</td></tr>
+<tr><td>(ellos)</td><td>saben</td><td>pueden</td></tr>
+</table>
+<div class="example"><span class="es">¿Sabes conducir? — Sí, pero no puedo conducir ahora porque no he traído las gafas.</span></div>
+<h4>Derecelendirme</h4>
+<div class="vocab-grid">
+<div class="vocab-item"><span class="es">Cocina muy bien</span><span class="tr">Çok iyi pişirir</span></div>
+<div class="vocab-item"><span class="es">Cocina bastante bien</span><span class="tr">Oldukça iyi</span></div>
+<div class="vocab-item"><span class="es">Cocina bastante mal</span><span class="tr">Oldukça kötü</span></div>
+<div class="vocab-item"><span class="es">Cocina muy mal</span><span class="tr">Çok kötü</span></div>
+<div class="vocab-item"><span class="es">Cocina fatal</span><span class="tr">Berbat</span></div>
+<div class="vocab-item"><span class="es">No cocina muy bien</span><span class="tr">Pek iyi değil</span></div>
+</div>
+</div>
+
+<div class="card"><h3>🔤 Adjetivos de Carácter: El Género (Cinsiyet)</h3>
+<table>
+<tr><th>-O / -A ile bitenler</th><th>-E ile bitenler (değişmez)</th><th>-ISTA ile bitenler (değişmez)</th><th>-AL ile bitenler (değişmez)</th></tr>
+<tr><td>divertid<span class="highlight">o</span>/divertid<span class="highlight">a</span><br>tímid<span class="highlight">o</span>/tímid<span class="highlight">a</span><br>simpátic<span class="highlight">o</span>/simpátic<span class="highlight">a</span></td>
+<td>intelligent<span class="highlight">e</span><br>pacient<span class="highlight">e</span><br>responsabl<span class="highlight">e</span><br>amabl<span class="highlight">e</span></td>
+<td>egoíst<span class="highlight">a</span><br>optimist<span class="highlight">a</span><br>pesimist<span class="highlight">a</span><br>realist<span class="highlight">a</span></td>
+<td>puntuaĺ<br>especial<br>normal<br>leal</td></tr>
+</table>
+<div class="tip">💡 <strong>-e, -ista, -al</strong> ile biten sıfatlar eril ve dişil için aynıdır: <em>un chico inteligente, una chica inteligente</em></div>
+</div>
+</div>
+
+</div>
+
+<div class="footer">
+<strong>VaBien Akademi</strong> · A1 Seviye İspanyolca İçerik Rehberi<br>
+© 2026 VaBien Akademi · Todos los derechos reservados
+</div>
+
+</body>
+</html>
